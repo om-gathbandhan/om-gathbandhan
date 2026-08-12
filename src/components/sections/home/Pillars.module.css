@@ -1,0 +1,46 @@
+.section {
+  padding-block: 80px;
+}
+
+.heading {
+  font-family: var(--font-serif);
+  font-size: clamp(30px, 3.6vw, 42px);
+  font-weight: 400;
+  margin: 0 0 38px;
+}
+
+.item {
+  background: var(--color-bg);
+  padding: 34px 30px;
+}
+
+.no {
+  font-family: var(--font-serif);
+  color: var(--color-accent);
+  font-size: 15px;
+  margin-bottom: 14px;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: 21px;
+  font-weight: 400;
+  margin: 0 0 10px;
+}
+
+.body {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--color-ink-body-soft);
+  margin: 0;
+}
+
+@media (max-width: 560px) {
+  .section {
+    padding-block: 56px;
+  }
+
+  .item {
+    padding: 30px 24px;
+  }
+}

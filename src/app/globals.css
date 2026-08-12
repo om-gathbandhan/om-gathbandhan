@@ -1,49 +1,164 @@
+/* ==========================================================================
+   Design tokens — every value below is lifted directly from the approved
+   Om Gathbandhan design. Change a token here and it propagates site-wide.
+   ========================================================================== */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Typography */
+  --font-sans: var(--font-jost), Jost, Helvetica, Arial, sans-serif;
+  --font-serif: var(--font-marcellus), Marcellus, Georgia, "Times New Roman", serif;
+
+  /* Surfaces */
+  --color-bg: #fbf8f3;
+  --color-bg-alt: #f6f1e9;
+  --color-surface: #efe9de;
+  --color-inverse: #1f1a17;
+  --color-inverse-alt: #2a241f;
+
+  /* Ink */
+  --color-ink: #1f1a17;
+  --color-ink-strong: #2a241f;
+  --color-ink-nav: #3a332d;
+  --color-ink-body: #544b43;
+  --color-ink-body-soft: #5a5148;
+  --color-ink-muted: #6b6259;
+  --color-ink-muted-soft: #8a7f72;
+
+  /* Ink on dark surfaces */
+  --color-on-inverse: #efe9de;
+  --color-on-inverse-bright: #ffffff;
+  --color-on-inverse-bar: #e9e2d6;
+  --color-on-inverse-heading: #f0e9de;
+  --color-on-inverse-body: #c6bcae;
+  --color-on-inverse-muted: #b9aea0;
+  --color-on-inverse-faint: #7c7268;
+
+  /* Brand */
+  --color-accent: #b8121b;
+  --color-accent-dark: #8e0d14;
+  --color-selection: #f3d9d9;
+
+  /* Lines */
+  --color-line: #e7dfd2;
+  --color-line-strong: #e3dacc;
+  --color-line-soft: #ddd3c4;
+  --color-line-button: #c9bfb0;
+  --color-line-inverse: #3c342d;
+  --color-line-inverse-soft: #362e28;
+  --color-line-inverse-muted: #6b6259;
+
+  /* Layout */
+  --container-max: 1240px;
+  --container-gutter: 24px;
+  --radius: 2px;
+
+  /* Breakpoint used by the header (kept here for documentation; media
+     queries cannot read custom properties). */
+  --nav-breakpoint: 1024px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+/* ==========================================================================
+   Base
+   ========================================================================== */
 
-html {
-  height: 100%;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
 html,
 body {
-  max-width: 100vw;
-  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  background: var(--color-bg);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
-  min-height: 100%;
-  display: flex;
-  flex-direction: column;
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+  font-family: var(--font-sans);
+  font-weight: 400;
+  color: var(--color-ink);
+  background: var(--color-bg);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-* {
-  box-sizing: border-box;
-  padding: 0;
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+  transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+}
+
+a:hover {
+  color: var(--color-accent-dark);
+}
+
+::selection {
+  background: var(--color-selection);
+}
+
+img,
+svg,
+iframe {
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+figure {
   margin: 0;
 }
 
-a {
+button,
+input,
+textarea,
+select {
+  font: inherit;
   color: inherit;
-  text-decoration: none;
 }
 
-@media (prefers-color-scheme: dark) {
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
   html {
-    color-scheme: dark;
+    scroll-behavior: auto;
   }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ==========================================================================
+   Shared utilities
+   ========================================================================== */
+
+/* Visually hidden, still announced by assistive technology. */
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }

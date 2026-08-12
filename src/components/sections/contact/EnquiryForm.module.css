@@ -1,0 +1,83 @@
+.card {
+  background: var(--color-bg-alt);
+  border: 1px solid var(--color-line);
+  padding: 34px 30px;
+}
+
+.heading {
+  font-family: var(--font-serif);
+  font-size: 26px;
+  font-weight: 400;
+  margin: 0 0 22px;
+}
+
+.fields {
+  display: grid;
+  gap: 16px;
+}
+
+.label {
+  display: grid;
+  gap: 7px;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+}
+
+.input {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  padding: 13px 14px;
+  border: 1px solid var(--color-line-soft);
+  background: var(--color-bg);
+  color: var(--color-ink);
+  border-radius: var(--radius);
+  letter-spacing: normal;
+  text-transform: none;
+  width: 100%;
+}
+
+.input::placeholder {
+  color: var(--color-ink-muted-soft);
+}
+
+.input:focus {
+  border-color: var(--color-accent);
+  outline: none;
+}
+
+.textarea {
+  composes: input;
+  resize: vertical;
+}
+
+.submit {
+  margin-top: 6px;
+  padding-inline: 24px;
+}
+
+.status {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--color-accent);
+  margin: 14px 0 0;
+}
+
+/* Keep the live region in the DOM, but take no space until it has a message. */
+.status:empty {
+  margin: 0;
+}
+
+.note {
+  font-size: 13.5px;
+  color: var(--color-ink-muted-soft);
+  margin: 16px 0 0;
+  line-height: 1.6;
+}
+
+@media (max-width: 560px) {
+  .card {
+    padding: 28px 22px;
+  }
+}

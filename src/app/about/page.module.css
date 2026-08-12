@@ -1,0 +1,109 @@
+.main {
+  padding-block: 72px 90px;
+}
+
+.header {
+  margin-bottom: 40px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 56px;
+  align-items: start;
+}
+
+.paragraph {
+  font-size: 17px;
+  line-height: 1.85;
+  color: var(--color-ink-body);
+  margin: 0 0 20px;
+}
+
+.paragraph:last-of-type {
+  margin-bottom: 0;
+}
+
+.partner {
+  margin-top: 38px;
+  border-top: 1px solid var(--color-line);
+  padding-top: 26px;
+}
+
+.partnerLabel {
+  font-size: 12px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-ink-muted-soft);
+  margin-bottom: 10px;
+}
+
+.partnerName {
+  font-family: var(--font-serif);
+  font-size: 24px;
+}
+
+.partnerAddress {
+  font-style: normal;
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: var(--color-ink-body-soft);
+  margin-top: 8px;
+}
+
+.media {
+  display: grid;
+  gap: 20px;
+}
+
+.milestones {
+  margin-top: 80px;
+  border-top: 1px solid var(--color-line);
+  padding-top: 50px;
+}
+
+.milestonesHeading {
+  font-family: var(--font-serif);
+  font-size: 32px;
+  font-weight: 400;
+  margin: 0 0 34px;
+}
+
+.milestoneGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 34px;
+}
+
+.milestone {
+  border-top: 2px solid var(--color-accent);
+  padding-top: 16px;
+}
+
+.milestoneYear {
+  font-family: var(--font-serif);
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+.milestoneText {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--color-ink-body-soft);
+  margin: 0;
+}
+
+@media (max-width: 560px) {
+  .main {
+    padding-block: 48px 64px;
+  }
+
+  .layout {
+    gap: 40px;
+  }
+
+  .milestones {
+    margin-top: 56px;
+    padding-top: 36px;
+  }
+}

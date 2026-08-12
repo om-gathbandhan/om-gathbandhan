@@ -1,0 +1,34 @@
+.card {
+  display: block;
+}
+
+.name {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  color: var(--color-ink);
+}
+
+.description {
+  line-height: 1.65;
+  color: var(--color-ink-body-soft);
+}
+
+/* Home page — "What we make" */
+.featured .name {
+  font-size: 22px;
+  margin: 18px 0 8px;
+}
+
+.featured .description {
+  font-size: 15px;
+}
+
+/* Products page grid */
+.catalogue .name {
+  font-size: 21px;
+  margin: 16px 0 6px;
+}
+
+.catalogue .description {
+  font-size: 14.5px;
+}

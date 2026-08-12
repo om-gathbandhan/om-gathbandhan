@@ -1,0 +1,27 @@
+.bar {
+  background: var(--color-inverse);
+  color: var(--color-on-inverse-bar);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 9px 20px;
+}
+
+.separator {
+  opacity: 0.5;
+}
+
+@media (max-width: 560px) {
+  .bar {
+    gap: 6px;
+    text-align: center;
+  }
+
+  .separator {
+    display: none;
+  }
+}

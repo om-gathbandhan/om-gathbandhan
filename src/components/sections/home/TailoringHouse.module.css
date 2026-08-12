@@ -1,0 +1,49 @@
+.section {
+  background: var(--color-inverse);
+  color: var(--color-on-inverse);
+}
+
+.inner {
+  padding-block: 80px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 56px;
+  align-items: center;
+}
+
+.plate {
+  background: #fff;
+  display: inline-block;
+  padding: 18px 24px;
+  border-radius: var(--radius);
+  margin-bottom: 26px;
+}
+
+.logo {
+  height: 52px;
+  width: auto;
+  display: block;
+}
+
+.heading {
+  font-family: var(--font-serif);
+  font-size: clamp(30px, 3.6vw, 44px);
+  font-weight: 400;
+  margin: 0 0 18px;
+  color: #fff;
+}
+
+.body {
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--color-on-inverse-body);
+  max-width: 48ch;
+  margin: 0 0 30px;
+}
+
+@media (max-width: 560px) {
+  .inner {
+    padding-block: 56px;
+    gap: 40px;
+  }
+}
